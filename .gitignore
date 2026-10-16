@@ -1,0 +1,18 @@
+# 中间产物（截图、对比图、会话提取件）
+work/
+node_modules/
+
+# 构建产物。**不能进仓库**：build.mjs 会把 assets/ 里的图以 base64 内嵌进 lib/client.js，
+# 所以它等同于把素材本身提交上去。
+lib/
+
+# 美术素材。**不属于本项目的授权范围**，使用者自备（见 assets/README.md 与根 README）。
+# 若你要提交自己的素材，把下面这行删掉或改成更窄的规则。
+assets/*
+!assets/README.md
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+*.log
+*.bak-*

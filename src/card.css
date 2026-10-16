@@ -1,0 +1,78 @@
+/*
+ * 达妮娅主题的设置卡片。
+ *
+ * 类前缀一律 dania-，样式全部走 --dsw-alias-* 语义 token（不写死颜色），
+ * 这样切明暗、换宿主配色时卡片自己会跟上。结构照 dsh-vesna-theme 的 card.css，
+ * 去掉它的「液态玻璃」相关部分。
+ */
+.dania-theme-card {
+  padding: 18px;
+  border: 1px solid var(--dsw-alias-border-l2);
+  border-top: 2px solid var(--dsw-alias-brand-primary);
+  border-radius: 16px;
+  background: var(--dsw-alias-bg-layer-1);
+  color: var(--dsw-alias-label-primary);
+}
+
+.dania-theme-heading { display: flex; align-items: center; gap: 8px; }
+.dania-theme-heading h3 { margin: 0; font: inherit; font-weight: 500; font-size: 14px; }
+.dania-theme-mark { color: var(--dsw-alias-brand-text); font-size: 22px; line-height: 1; }
+
+.dania-theme-description,
+.dania-theme-status { margin: 8px 0; color: var(--dsw-alias-label-secondary); font-size: 13px; line-height: 1.6; }
+
+.dania-theme-options { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.dania-theme-options button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  font: inherit; font-size: 13px; line-height: 1.5; min-height: 40px; padding: 7px 11px;
+  border: 1px solid var(--dsw-alias-border-l4); border-radius: 10px;
+  background: var(--dsw-alias-bg-layer-1); color: var(--dsw-alias-label-primary); cursor: pointer;
+}
+.dania-theme-options button:hover { background: var(--dsw-alias-interactive-bg-hover); }
+.dania-theme-options button[aria-pressed=true] {
+  background: var(--dsw-alias-brand-primary);
+  color: var(--dsw-alias-label-primary-inverted);
+  border-color: var(--dsw-alias-brand-primary);
+}
+.dania-theme-options button:focus-visible { outline: 2px solid var(--dsw-alias-brand-text); outline-offset: 3px; }
+.dania-theme-options button:disabled { opacity: .5; cursor: default; }
+
+.dania-theme-swatches { display: flex; gap: 7px; align-items: center; margin: 12px 0; }
+.dania-theme-swatch { width: 19px; height: 19px; border: 1px solid var(--dsw-alias-border-l3); border-radius: 50%; }
+.dania-theme-status { min-height: 21px; }
+
+/* 壁纸预览：上边贴到卡片边（负 margin 抵消 padding），底边一条发丝线收口 */
+.dania-wallpaper-preview {
+  height: 170px; margin: -18px -18px 14px; overflow: hidden;
+  border-radius: 15px 15px 0 0; border-bottom: 1px solid var(--dsw-alias-border-l2);
+  background: #17162B;
+}
+.dania-wallpaper-preview img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* 表情：独立图，所以 contain 而不是雪碧图的 300% 200% */
+.dania-sticker {
+  display: inline-block; flex-shrink: 0; width: 38px; height: 38px;
+  background-repeat: no-repeat; background-size: contain; background-position: center;
+  vertical-align: middle;
+}
+.dania-theme-options .dania-sticker { width: 28px; height: 28px; }
+
+.dania-decoration-options { display: flex; flex-wrap: wrap; gap: 16px; margin: 14px 0; }
+.dania-decoration-options label { display: inline-flex; align-items: center; gap: 7px; min-height: 32px; cursor: pointer; font-size: 13px; }
+.dania-decoration-options input { accent-color: var(--dsw-alias-brand-primary); width: 16px; height: 16px; }
+
+.dania-sticker-gallery {
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px;
+  padding: 10px 0; border-top: 1px solid var(--dsw-alias-border-l2);
+}
+.dania-sticker-gallery > div {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  color: var(--dsw-alias-label-secondary); font-size: 11px; text-align: center;
+}
+.dania-sticker-gallery .dania-sticker { width: 56px; height: 56px; max-width: 100%; aspect-ratio: 1; }
+
+@media (max-width: 600px) {
+  .dania-theme-card { padding: 12px; }
+  .dania-wallpaper-preview { margin: -12px -12px 12px; height: 140px; }
+  .dania-sticker-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
