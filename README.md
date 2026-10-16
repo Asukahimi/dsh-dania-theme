@@ -52,7 +52,7 @@
 | `assets/sticker-1.webp` | 384×384 | 同上。主页欢迎区 |
 | `assets/sticker-2.webp` | 384×384 | 同上。新会话按钮 / 添加文件悬停 / 发送按钮 |
 | `assets/sticker-3.webp` | 384×384 | 同上。「有问题的回答」悬停浮层 |
-| `assets/sticker-4.webp` | 300×300 | 可选第 5 张，**默认不挂 UI**，只在设置卡片的画廊里出现 |
+| `assets/sticker-4.webp` | 300×300 | **可选**第 5 张：不挂任何 UI 位置，只出现在设置卡片的画廊里。不存在时构建会跳过它，画廊也不显示 |
 
 索引与位置的对应写在 `src/art.js` 顶部；想换位置或复用贴纸，改那里的 `sticker(<索引>, ...)`。
 
@@ -199,7 +199,7 @@ be committing the images. After cloning, prepare:
 | `assets/sticker-1.webp` | 384×384 | Same. Home hero area |
 | `assets/sticker-2.webp` | 384×384 | Same. New session / Add file hover / Send |
 | `assets/sticker-3.webp` | 384×384 | Same. "Bad response" hover |
-| `assets/sticker-4.webp` | 300×300 | Optional fifth sticker. **Not mounted anywhere** — it only shows in the settings gallery |
+| `assets/sticker-4.webp` | 300×300 | **Optional** fifth sticker. Not mounted anywhere — it only appears in the settings gallery. If absent, the build skips it and the gallery hides it |
 
 How indices map to positions is documented at the top of `src/art.js`; to remount or
 reuse a sticker, change the index in its `sticker(<n>, ...)` call.

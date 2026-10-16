@@ -150,8 +150,10 @@ export function makeCard(React, assets) {
       h('p', { className: 'dania-theme-description' }, t('artNote')),
       state.enabled && state.stickers
         ? h('div', { className: 'dania-sticker-gallery', 'aria-label': t('stickers') },
-            [0, 1, 2, 3, 4].map((i) => h('div', { key: i, title: t('s' + i) },
-              sticker(i), h('span', null, t('s' + i)))))
+            // 按实际打包进来的张数渲染：第 5 张是可选的，没有就不画
+            Array.from({ length: assets.individual.length }, (_, i) => i).map((i) =>
+              h('div', { key: i, title: t('s' + i) },
+                sticker(i), h('span', null, t('s' + i)))))
         : null,
       h('p', { className: 'dania-theme-status', role: 'status', 'aria-live': 'polite' },
         t(activeKey), ' · ', t(state.storageState)),
