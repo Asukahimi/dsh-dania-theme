@@ -1,5 +1,7 @@
 # DSH 自定义主题 · 项目
 
+> 仓库：<https://github.com/Asukahimi/dsh-dania-theme>（public，代码 MIT，素材不入库）
+
 给 DeepSeek Harness Desktop 做**可换角色**的界面主题。已交付第一个角色：**达妮娅**。
 
 > 这是**项目总览**；`README.md` 是**这个包的技术文档**（结构、机制、决策、已知风险）。

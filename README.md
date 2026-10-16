@@ -4,6 +4,8 @@
 
 **中文** | [**English**](#english)
 
+> 仓库：<https://github.com/Asukahimi/dsh-dania-theme>
+>
 > 这是一个**可换角色的模板**。仓库里这份是"达妮娅"实例，用
 > `node scripts/new-theme.mjs --slug <名字> --name <显示名>` 可以派生出别的角色主题。
 
