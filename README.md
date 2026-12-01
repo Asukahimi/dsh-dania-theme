@@ -1,5 +1,10 @@
 # DSH Dania Theme · 达妮娅主题
 
+> ⚠️ **已废弃 / DEPRECATED**
+>
+> 本仓库不再维护，继任者是 [dsh-nier-theme](https://github.com/Asukahimi/dsh-nier-theme)。
+> 代码保留可用，但不再跟随 DSH 新版本继续适配。
+
 给 **DeepSeek Harness Desktop** 的角色主题插件：明暗配色 + 全窗口壁纸 + 按钮表情 + 设置卡片。
 
 **中文** | [**English**](#english)
